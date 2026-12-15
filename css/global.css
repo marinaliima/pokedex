@@ -1,0 +1,153 @@
+/* global.css - estilo geral do site */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* menu */
+.menu {
+  background-color: #c62828;
+  padding: 15px;
+  text-align: center;
+}
+
+.menu img {
+  width: 40px;
+  vertical-align: middle; /*Colocamos isso para alinhar a imagem com o texto*/
+}
+
+.menu a {
+  color: white;
+  font-weight: bold;
+  margin: 0 10px;
+}
+
+.menu a:hover {
+  color: #ffcb05;
+}
+
+/* topo de cada pagina */
+.topo {
+  background-color: #3b4cca;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.topo h1 {
+  margin-bottom: 10px;
+}
+
+.sinal {
+  border-bottom: solid 2px;
+  padding-bottom: 4px;
+}
+
+/* textos da pagina inicial */
+.conteudo {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+  line-height: 1.6;
+}
+
+.conteudo h2 {
+  color: #c62828;
+  margin-bottom: 10px;
+}
+
+.opcoes {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+  line-height: 1.6;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* botoes dos elementos na pagina inicial */
+.botao {
+  display: block;
+  max-width: 400px;
+  margin: 15px auto;
+  padding: 20px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 10px;
+}
+
+/* mensagem de carregando e de erro */
+.mensagem {
+  text-align: center;
+  font-size: 20px;
+  margin: 30px;
+}
+
+/* grade das cartas: 3 colunas no computador */
+.grade {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* integrantes da equipe */
+.membro {
+  background-color: white;
+  border: 2px solid #c62828;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  width: 30%;
+}
+
+.membro img {
+  width: 140px;
+  height: 140px;
+  border-radius: 70px;
+  margin-bottom: 10px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.membro h3 {
+  margin-bottom: 5px;
+}
+
+.membro p {
+  margin: 8px 0;
+}
+
+.membro a {
+  color: #3b4cca;
+  font-weight: bold;
+}
+
+/* rodape */
+.rodape {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+
