@@ -1,0 +1,94 @@
+/* temas.css - cores de cada elemento */
+
+/* fogo */
+.tema-fogo .menu {
+    background-color: #e8541e;
+}
+
+.tema-fogo .topo {
+    background-color: #e8541e;
+}
+
+.tema-fogo .tcg-card {
+    border-color: #e8541e;
+    background-color: #fff3e8;
+}
+
+.tema-fogo .card-header {
+    background-color: #e8541e;
+}
+
+/* agua */
+.tema-agua .menu {
+    background-color: #2a7fd4;
+}
+
+.tema-agua .topo {
+    background-color: #2a7fd4;
+}
+
+.tema-agua .tcg-card {
+    border-color: #2a7fd4;
+    background-color: #e8f3ff;
+}
+
+.tema-agua .card-header {
+    background-color: #2a7fd4;
+}
+
+/* terra */
+.tema-terra .menu {
+    background-color: #a1763a;
+}
+
+.tema-terra .topo {
+    background-color: #a1763a;
+}
+
+.tema-terra .tcg-card {
+    border-color: #a1763a;
+    background-color: #f7efe2;
+}
+
+.tema-terra .card-header {
+    background-color: #a1763a;
+}
+
+/* planta */
+.tema-planta .menu {
+    background-color: #3fa34d;
+}
+
+.tema-planta .topo {
+    background-color: #3fa34d;
+}
+
+.tema-planta .tcg-card {
+    border-color: #3fa34d;
+    background-color: #eaf8ec;
+}
+
+.tema-planta .card-header {
+    background-color: #3fa34d;
+}
+
+/* botoes da pagina inicial */
+.botao.fogo-cor {
+    background-color: #e8541e;
+    width: 25%;
+}
+
+.botao.agua-cor {
+    background-color: #2a7fd4;
+    width: 25%;
+}
+
+.botao.terra-cor {
+    background-color: #a1763a;
+    width: 25%;
+}
+
+.botao.planta-cor {
+    background-color: #3fa34d;
+    width: 25%;
+}
